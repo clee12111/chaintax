@@ -1,0 +1,48 @@
+# Real/large data artifacts — never commit transaction data
+data/processed/
+data/alchemy_raw/
+data/whale/
+postprocess/prices_cache.json
+postprocess/unified/
+postprocess/fees/
+*.docx
+
+# Output: ignore everything except the pruned wynn demo
+output/*
+!output/wynn/
+output/wynn/*
+!output/wynn/2025/
+output/wynn/2025/*.pdf
+*.pdf
+!output/wynn/2025/*.pdf
+
+# Sample data stays (public demo exports, no PII)
+# data/sample/ is NOT ignored
+
+# Standard Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/settings.json
+.idea/
+*.swp
+
+# Tool / session files
+.claude/
+SESSION_STATE.md
+hyperliquidphase.txt
+edge_cases.md
+CLAUDE.md
