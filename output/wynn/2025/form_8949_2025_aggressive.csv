@@ -1,0 +1,151 @@
+description,date_acquired,date_sold,proceeds,basis,adjustment_code,gain_loss,term,lot_id,method,notes
+kPEPE Perp (Lot 8e29e224),03/13/2025,03/15/2025,359.96,359.37,B,0.6,SHORT,8e29e224,FIFO,Aggressive treatment: funding adj $0.19 applied to basis
+kPEPE Perp (Lot acc165d9),03/18/2025,03/21/2025,1665.9,1497.87,B,168.04,SHORT,acc165d9,FIFO,Aggressive treatment: funding adj $1.06 applied to basis
+kPEPE Perp (Lot c90302a0),03/22/2025,03/23/2025,26878.15,26884.06,B,-5.91,SHORT,c90302a0,FIFO,Aggressive treatment: funding adj $0.36 applied to basis
+ETH Perp (Lot 21de8d8b),03/24/2025,03/24/2025,20.02,19.82,B,0.2,SHORT,21de8d8b,FIFO,
+kPEPE Perp (Lot 6a6b89a4),03/26/2025,04/03/2025,15531.43,17493.13,B,-1961.7,SHORT,6a6b89a4,FIFO,Aggressive treatment: funding adj $59.45 applied to basis
+TRUMP Perp (Lot b7446ca3),04/10/2025,04/25/2025,152252.98,90390.34,B,61862.64,SHORT,b7446ca3,FIFO,Aggressive treatment: funding adj $-68.04 applied to basis
+kPEPE Perp (Lot 72390c21),03/31/2025,04/25/2025,6852.09,5484.25,B,1367.85,SHORT,72390c21,FIFO,Aggressive treatment: funding adj $43.81 applied to basis
+TRUMP Perp (Lot 43405dec),04/11/2025,05/01/2025,196440.85,119685.61,B,76755.24,SHORT,43405dec,FIFO,Aggressive treatment: funding adj $31.25 applied to basis
+TRUMP Perp (Lot b7775c3c),04/11/2025,05/01/2025,196112.0,119824.68,B,76287.32,SHORT,b7775c3c,FIFO,Aggressive treatment: funding adj $31.25 applied to basis
+TRUMP Perp (Lot 69e90ac8),04/11/2025,05/03/2025,191615.27,120549.48,B,71065.79,SHORT,69e90ac8,FIFO,Aggressive treatment: funding adj $-353.72 applied to basis
+BTC Perp (Lot a6b65961),05/02/2025,05/03/2025,1539.5,1545.64,B,-6.13,SHORT,a6b65961,FIFO,Aggressive treatment: funding adj $0.39 applied to basis
+BTC Perp (Lot 5a80e4c4),05/04/2025,05/05/2025,9523.57,9688.71,B,-165.14,SHORT,5a80e4c4,FIFO,Aggressive treatment: funding adj $-2.72 applied to basis
+FARTCOIN Perp (Lot b9cc8b84),04/19/2025,05/06/2025,776.22,574.92,B,201.3,SHORT,b9cc8b84,FIFO,Aggressive treatment: funding adj $23.52 applied to basis
+BTC Perp (Lot 6737dac5),05/06/2025,05/08/2025,697090.69,645540.59,B,51550.09,SHORT,6737dac5,FIFO,Aggressive treatment: funding adj $367.25 applied to basis
+BTC Perp (Lot ed37f073),05/06/2025,05/09/2025,783764.79,718199.69,B,65565.09,SHORT,ed37f073,FIFO,Aggressive treatment: funding adj $603.06 applied to basis
+TRUMP Perp (Lot 5193b4c3),04/11/2025,05/10/2025,177133.17,98981.16,B,78152.01,SHORT,5193b4c3,FIFO,"Aggressive treatment: funding adj $-1,072.33 applied to basis"
+HYPE Perp (Lot 2e9d6d85),05/10/2025,05/11/2025,4587.53,4514.82,B,72.71,SHORT,2e9d6d85,FIFO,Aggressive treatment: funding adj $2.35 applied to basis
+TRUMP Perp (Lot 8f6bd2b5),04/20/2025,05/12/2025,133589.17,78585.61,B,55003.56,SHORT,8f6bd2b5,FIFO,Aggressive treatment: funding adj $-537.95 applied to basis
+TRUMP Perp (Lot 04a0bd8d),05/10/2025,05/12/2025,22.09,24.0,B,-1.91,SHORT,04a0bd8d,FIFO,Aggressive treatment: funding adj $-0.00 applied to basis
+BTC Perp (Lot 78900860),05/06/2025,05/13/2025,800915.58,730570.79,B,70344.79,SHORT,78900860,FIFO,"Aggressive treatment: funding adj $2,581.46 applied to basis"
+BTC Perp (Lot 81ba62dd),05/06/2025,05/16/2025,689394.2,628074.04,B,61320.17,SHORT,81ba62dd,FIFO,"Aggressive treatment: funding adj $2,753.15 applied to basis"
+BTC Perp (Lot 5628bf52),05/06/2025,05/16/2025,670477.75,610426.85,B,60050.9,SHORT,5628bf52,FIFO,"Aggressive treatment: funding adj $2,681.67 applied to basis"
+BTC Perp (Lot 871e364b),05/06/2025,05/16/2025,520148.03,473077.63,B,47070.4,SHORT,871e364b,FIFO,"Aggressive treatment: funding adj $2,080.78 applied to basis"
+BTC Perp (Lot 4390d59a),05/06/2025,05/16/2025,621535.79,565250.15,B,56285.64,SHORT,4390d59a,FIFO,"Aggressive treatment: funding adj $2,487.35 applied to basis"
+BTC Perp (Lot 90a73566),05/06/2025,05/16/2025,526972.61,479707.55,B,47265.06,SHORT,90a73566,FIFO,"Aggressive treatment: funding adj $2,108.43 applied to basis"
+BTC Perp (Lot dddfe1c5),05/06/2025,05/16/2025,607924.29,554068.87,B,53855.41,SHORT,dddfe1c5,FIFO,"Aggressive treatment: funding adj $2,433.72 applied to basis"
+BTC Perp (Lot da7548f7),05/12/2025,05/16/2025,2998.48,3003.97,B,-5.48,SHORT,da7548f7,FIFO,Aggressive treatment: funding adj $3.13 applied to basis
+kPEPE Perp (Lot e5dd1370),04/03/2025,05/18/2025,299.95,165.53,B,134.42,SHORT,e5dd1370,FIFO,Aggressive treatment: funding adj $4.89 applied to basis
+kPEPE Perp (Lot 9d5f8552),04/03/2025,05/18/2025,171381.6,91706.69,B,79674.9,SHORT,9d5f8552,FIFO,"Aggressive treatment: funding adj $2,695.48 applied to basis"
+BTC Perp (Lot 0c85b7c8),05/16/2025,05/19/2025,3001.2,3022.18,B,-20.98,SHORT,0c85b7c8,FIFO,Aggressive treatment: funding adj $5.27 applied to basis
+XRP Perp (Lot 91e7b173),05/12/2025,05/19/2025,401077.59,453859.88,B,-52782.29,SHORT,91e7b173,FIFO,"Aggressive treatment: funding adj $1,906.40 applied to basis"
+XRP Perp (Lot 9109c994),05/12/2025,05/19/2025,518217.42,586450.54,B,-68233.12,SHORT,9109c994,FIFO,"Aggressive treatment: funding adj $2,462.02 applied to basis"
+XRP Perp (Lot f96b66f0),05/12/2025,05/19/2025,402488.38,455779.68,B,-53291.3,SHORT,f96b66f0,FIFO,"Aggressive treatment: funding adj $1,912.78 applied to basis"
+XRP Perp (Lot c400d4f7),05/12/2025,05/19/2025,13331.61,15097.19,B,-1765.58,SHORT,c400d4f7,FIFO,Aggressive treatment: funding adj $63.39 applied to basis
+XRP Perp (Lot b46e775d),05/12/2025,05/19/2025,489717.59,555085.03,B,-65367.44,SHORT,b46e775d,FIFO,"Aggressive treatment: funding adj $2,328.64 applied to basis"
+XRP Perp (Lot 6b6dc2ae),05/12/2025,05/19/2025,562245.83,636953.65,B,-74707.82,SHORT,6b6dc2ae,FIFO,"Aggressive treatment: funding adj $2,672.70 applied to basis"
+XRP Perp (Lot 60dfdc3e),05/12/2025,05/19/2025,338021.34,388636.7,B,-50615.36,SHORT,60dfdc3e,FIFO,"Aggressive treatment: funding adj $1,609.06 applied to basis"
+XRP Perp (Lot f1834e95),05/12/2025,05/19/2025,516459.6,593768.48,B,-77308.88,SHORT,f1834e95,FIFO,"Aggressive treatment: funding adj $2,458.37 applied to basis"
+XRP Perp (Lot f1834e95),05/12/2025,05/19/2025,586769.86,674456.67,B,-87686.81,SHORT,f1834e95,FIFO,"Aggressive treatment: funding adj $2,792.44 applied to basis"
+XRP Perp (Lot caa384e8),05/13/2025,05/19/2025,632072.04,675855.79,B,-43783.75,SHORT,caa384e8,FIFO,"Aggressive treatment: funding adj $1,572.05 applied to basis"
+XRP Perp (Lot 2e38f7bd),05/13/2025,05/19/2025,701208.83,751606.78,B,-50397.95,SHORT,2e38f7bd,FIFO,"Aggressive treatment: funding adj $1,743.78 applied to basis"
+XRP Perp (Lot 3ee9eb0d),05/13/2025,05/19/2025,554082.29,608329.42,B,-54247.13,SHORT,3ee9eb0d,FIFO,"Aggressive treatment: funding adj $1,379.76 applied to basis"
+XRP Perp (Lot bbb889ef),05/13/2025,05/19/2025,513042.37,565159.53,B,-52117.16,SHORT,bbb889ef,FIFO,"Aggressive treatment: funding adj $1,278.90 applied to basis"
+BTC Perp (Lot 6e42f972),05/19/2025,05/20/2025,11.56,11.36,B,0.2,SHORT,6e42f972,FIFO,Aggressive treatment: funding adj $0.00 applied to basis
+BTC Perp (Lot 90ca8c55),05/19/2025,05/20/2025,3047.23,3015.71,B,31.52,SHORT,90ca8c55,FIFO,Aggressive treatment: funding adj $0.86 applied to basis
+BTC Perp (Lot 3049abee),05/19/2025,05/21/2025,2516581.58,2447486.73,B,69094.85,SHORT,3049abee,FIFO,"Aggressive treatment: funding adj $2,270.42 applied to basis"
+BTC Perp (Lot 140526e8),05/20/2025,05/21/2025,91200.94,89462.52,B,1738.42,SHORT,140526e8,FIFO,Aggressive treatment: funding adj $56.91 applied to basis
+BTC Perp (Lot 7d7306d9),05/20/2025,05/21/2025,176.04,175.5,B,0.53,SHORT,7d7306d9,FIFO,Aggressive treatment: funding adj $0.11 applied to basis
+kPEPE Perp (Lot 34f3a1de),04/19/2025,05/21/2025,115805.88,65471.63,B,50334.25,SHORT,34f3a1de,FIFO,"Aggressive treatment: funding adj $1,835.16 applied to basis"
+kPEPE Perp (Lot 11f741ee),04/24/2025,05/21/2025,499.92,338.05,B,161.87,SHORT,11f741ee,FIFO,Aggressive treatment: funding adj $7.55 applied to basis
+BTC Perp (Lot 0c512dd0),05/20/2025,05/22/2025,17821.56,17038.22,B,783.35,SHORT,0c512dd0,FIFO,Aggressive treatment: funding adj $33.37 applied to basis
+BTC Perp (Lot e6087ec2),05/21/2025,05/22/2025,651.74,641.03,B,10.7,SHORT,e6087ec2,FIFO,Aggressive treatment: funding adj $0.83 applied to basis
+SUI Perp (Lot 07dee776),05/22/2025,05/23/2025,480642.41,537349.88,B,-56707.47,SHORT,07dee776,FIFO,Aggressive treatment: funding adj $460.95 applied to basis
+SUI Perp (Lot ad003048),05/22/2025,05/23/2025,384484.72,427914.82,B,-43430.1,SHORT,ad003048,FIFO,Aggressive treatment: funding adj $368.75 applied to basis
+ETH Perp (Lot aa38618a),05/23/2025,05/23/2025,776684.43,828522.91,B,-51838.47,SHORT,aa38618a,FIFO,
+ETH Perp (Lot cc983a82),05/23/2025,05/23/2025,678299.24,723891.01,B,-45591.77,SHORT,cc983a82,FIFO,
+ETH Perp (Lot 4f1434d4),05/23/2025,05/23/2025,1002.06,1067.87,B,-65.82,SHORT,4f1434d4,FIFO,
+kPEPE Perp (Lot 5dd805b2),05/07/2025,05/23/2025,219061.37,133228.93,B,85832.44,SHORT,5dd805b2,FIFO,"Aggressive treatment: funding adj $3,420.20 applied to basis"
+kPEPE Perp (Lot fc08bc37),05/07/2025,05/23/2025,308126.98,187677.66,B,120449.32,SHORT,fc08bc37,FIFO,"Aggressive treatment: funding adj $4,804.09 applied to basis"
+BTC Perp (Lot 77b59829),05/21/2025,05/24/2025,1078.25,1089.85,B,-11.6,SHORT,77b59829,FIFO,Aggressive treatment: funding adj $3.61 applied to basis
+BTC Perp (Lot 53369345),05/21/2025,05/24/2025,12513.41,12832.59,B,-319.18,SHORT,53369345,FIFO,Aggressive treatment: funding adj $42.11 applied to basis
+BTC Perp (Lot 565e2c36),05/21/2025,05/24/2025,19996.31,20282.71,B,-286.4,SHORT,565e2c36,FIFO,Aggressive treatment: funding adj $66.87 applied to basis
+BTC Perp (Lot 4ed0a24f),05/22/2025,05/24/2025,1191957.39,1238254.39,B,-46297.0,SHORT,4ed0a24f,FIFO,"Aggressive treatment: funding adj $2,441.95 applied to basis"
+BTC Perp (Lot f448b47e),05/23/2025,05/24/2025,50084.0,50722.13,B,-638.13,SHORT,f448b47e,FIFO,Aggressive treatment: funding adj $17.70 applied to basis
+BTC Perp (Lot a0c7ffd8),05/23/2025,05/24/2025,3353001.15,3425904.5,B,-72903.35,SHORT,a0c7ffd8,FIFO,"Aggressive treatment: funding adj $1,186.68 applied to basis"
+BTC Perp (Lot f7a46408),05/23/2025,05/24/2025,3162773.96,3220283.56,B,-57509.6,SHORT,f7a46408,FIFO,"Aggressive treatment: funding adj $1,114.44 applied to basis"
+BTC Perp (Lot 206c09f0),05/23/2025,05/24/2025,95138.93,96910.39,B,-1771.45,SHORT,206c09f0,FIFO,Aggressive treatment: funding adj $33.52 applied to basis
+BTC Perp (Lot 501d4199),05/23/2025,05/24/2025,3445002.22,3519989.89,B,-74987.67,SHORT,501d4199,FIFO,"Aggressive treatment: funding adj $1,215.34 applied to basis"
+BTC Perp (Lot 2b05a471),05/23/2025,05/24/2025,3211541.9,3295498.21,B,-83956.31,SHORT,2b05a471,FIFO,"Aggressive treatment: funding adj $1,134.03 applied to basis"
+BTC Perp (Lot ca3182fa),05/24/2025,05/24/2025,11.81,11.91,B,-0.1,SHORT,ca3182fa,FIFO,
+BTC Perp (Lot a24d9611),05/24/2025,05/24/2025,4297217.76,4340789.88,B,-43572.12,SHORT,a24d9611,FIFO,
+BTC Perp (Lot 034a5885),05/25/2025,05/25/2025,26127.77,26061.63,B,66.14,SHORT,034a5885,FIFO,
+BTC Perp (Lot 28b76e35),05/25/2025,05/25/2025,20399.45,20002.92,B,396.54,SHORT,28b76e35,FIFO,
+BTC Perp (Lot 94ffe324),05/25/2025,05/25/2025,3452824.05,3389581.96,B,63242.09,SHORT,94ffe324,FIFO,
+BTC Perp (Lot 79adde5f),05/25/2025,05/25/2025,3917126.63,3842950.07,B,74176.56,SHORT,79adde5f,FIFO,
+BTC Perp (Lot 2b22996a),05/25/2025,05/25/2025,10491892.7,10293213.25,B,198679.44,SHORT,2b22996a,FIFO,
+BTC Perp (Lot 2d121d18),05/25/2025,05/25/2025,9854231.03,9667626.65,B,186604.38,SHORT,2d121d18,FIFO,
+BTC Perp (Lot ff879e63),05/25/2025,05/25/2025,5200829.56,5102344.19,B,98485.37,SHORT,ff879e63,FIFO,
+BTC Perp (Lot a6882c7f),05/25/2025,05/25/2025,7549289.04,7399403.85,B,149885.19,SHORT,a6882c7f,FIFO,
+BTC Perp (Lot cb9212b3),05/25/2025,05/25/2025,4472434.69,4383720.79,B,88713.9,SHORT,cb9212b3,FIFO,
+BTC Perp (Lot 522dccf6),05/25/2025,05/25/2025,2693507.79,2641435.98,B,52071.81,SHORT,522dccf6,FIFO,
+BTC Perp (Lot 754aec33),05/25/2025,05/25/2025,3842269.95,3771867.15,B,70402.81,SHORT,754aec33,FIFO,
+BTC Perp (Lot 754aec33),05/25/2025,05/25/2025,4865963.71,4778731.78,B,87231.93,SHORT,754aec33,FIFO,
+BTC Perp (Lot 4cb577ff),05/25/2025,05/25/2025,4589254.85,4506983.46,B,82271.39,SHORT,4cb577ff,FIFO,
+BTC Perp (Lot 4cb577ff),05/25/2025,05/25/2025,6399937.64,6285206.22,B,114731.42,SHORT,4cb577ff,FIFO,
+BTC Perp (Lot 78b4b061),05/25/2025,05/25/2025,3503930.19,3441115.38,B,62814.82,SHORT,78b4b061,FIFO,
+BTC Perp (Lot 78b4b061),05/25/2025,05/25/2025,7361116.89,7229154.45,B,131962.45,SHORT,78b4b061,FIFO,
+BTC Perp (Lot b03197d7),05/25/2025,05/25/2025,6745113.16,6624193.79,B,120919.37,SHORT,b03197d7,FIFO,
+BTC Perp (Lot 0d745ab3),05/25/2025,05/25/2025,4793957.33,4710700.01,B,83257.32,SHORT,0d745ab3,FIFO,
+BTC Perp (Lot 35f0d6d3),05/25/2025,05/25/2025,6306500.18,6193376.41,B,113123.77,SHORT,35f0d6d3,FIFO,
+BTC Perp (Lot 52351796),05/25/2025,05/25/2025,8818464.71,8659567.14,B,158897.57,SHORT,52351796,FIFO,
+BTC Perp (Lot 2faeea01),05/25/2025,05/25/2025,4779773.45,4698247.8,B,81525.65,SHORT,2faeea01,FIFO,
+BTC Perp (Lot 42b30469),05/25/2025,05/25/2025,2867825.87,2816782.94,B,51042.93,SHORT,42b30469,FIFO,
+BTC Perp (Lot c6053f03),05/25/2025,05/25/2025,5274749.79,5185747.59,B,89002.2,SHORT,c6053f03,FIFO,
+BTC Perp (Lot 824af554),05/25/2025,05/25/2025,6648644.87,6541627.89,B,107016.98,SHORT,824af554,FIFO,
+BTC Perp (Lot 824af554),05/25/2025,05/25/2025,4667486.37,4592484.88,B,75001.49,SHORT,824af554,FIFO,
+BTC Perp (Lot ae4acba7),05/25/2025,05/25/2025,5644760.01,5553614.14,B,91145.88,SHORT,ae4acba7,FIFO,
+BTC Perp (Lot 9298934e),05/25/2025,05/25/2025,11.98,11.82,B,0.16,SHORT,9298934e,FIFO,
+BTC Perp (Lot fada0a65),05/26/2025,05/27/2025,1857089.34,1902600.18,B,-45510.84,SHORT,fada0a65,FIFO,Aggressive treatment: funding adj $529.25 applied to basis
+BTC Perp (Lot 442336c7),05/26/2025,05/27/2025,4184106.25,4288945.38,B,-104839.13,SHORT,442336c7,FIFO,"Aggressive treatment: funding adj $1,191.01 applied to basis"
+BTC Perp (Lot 556a3235),05/26/2025,05/27/2025,889.01,909.67,B,-20.66,SHORT,556a3235,FIFO,Aggressive treatment: funding adj $0.25 applied to basis
+BTC Perp (Lot b35d94bc),05/26/2025,05/27/2025,884.24,902.4,B,-18.16,SHORT,b35d94bc,FIFO,Aggressive treatment: funding adj $0.25 applied to basis
+BTC Perp (Lot 6d0e49e9),05/26/2025,05/27/2025,2785943.72,2847069.55,B,-61125.83,SHORT,6d0e49e9,FIFO,Aggressive treatment: funding adj $788.31 applied to basis
+BTC Perp (Lot 544cde14),05/26/2025,05/27/2025,2334304.52,2385521.03,B,-51216.51,SHORT,544cde14,FIFO,Aggressive treatment: funding adj $660.52 applied to basis
+BTC Perp (Lot cacdbf09),05/26/2025,05/27/2025,2466483.43,2520554.27,B,-54070.84,SHORT,cacdbf09,FIFO,Aggressive treatment: funding adj $697.92 applied to basis
+BTC Perp (Lot f58c2603),05/26/2025,05/27/2025,4464492.85,4562447.39,B,-97954.54,SHORT,f58c2603,FIFO,"Aggressive treatment: funding adj $1,263.27 applied to basis"
+BTC Perp (Lot 7411a7bb),05/26/2025,05/27/2025,3076150.64,3150848.15,B,-74697.5,SHORT,7411a7bb,FIFO,Aggressive treatment: funding adj $871.24 applied to basis
+BTC Perp (Lot 89a0af25),05/26/2025,05/27/2025,2603594.36,2648019.79,B,-44425.44,SHORT,89a0af25,FIFO,Aggressive treatment: funding adj $729.94 applied to basis
+BTC Perp (Lot a21a9d8b),05/26/2025,05/27/2025,4790322.74,4874180.26,B,-83857.53,SHORT,a21a9d8b,FIFO,"Aggressive treatment: funding adj $1,343.83 applied to basis"
+BTC Perp (Lot 3c451809),05/26/2025,05/27/2025,74592.29,75709.65,B,-1117.36,SHORT,3c451809,FIFO,Aggressive treatment: funding adj $20.88 applied to basis
+BTC Perp (Lot 857c74a2),05/27/2025,05/28/2025,1003.09,1009.14,B,-6.05,SHORT,857c74a2,FIFO,Aggressive treatment: funding adj $0.31 applied to basis
+BTC Perp (Lot 0fa40c30),05/27/2025,05/28/2025,11.98,12.16,B,-0.18,SHORT,0fa40c30,FIFO,Aggressive treatment: funding adj $0.00 applied to basis
+BTC Perp (Lot c0424768),05/27/2025,05/28/2025,16972.4,17115.99,B,-143.58,SHORT,c0424768,FIFO,Aggressive treatment: funding adj $5.18 applied to basis
+BTC Perp (Lot 90dcee33),05/28/2025,05/28/2025,11.93,11.97,B,-0.04,SHORT,90dcee33,FIFO,
+BTC Perp (Lot aa302309),05/28/2025,05/29/2025,902.03,914.64,B,-12.62,SHORT,aa302309,FIFO,Aggressive treatment: funding adj $0.45 applied to basis
+BTC Perp (Lot a2216d44),05/28/2025,05/29/2025,978.61,985.85,B,-7.23,SHORT,a2216d44,FIFO,Aggressive treatment: funding adj $0.49 applied to basis
+BTC Perp (Lot cdbe21f3),05/28/2025,05/29/2025,969.06,986.62,B,-17.55,SHORT,cdbe21f3,FIFO,Aggressive treatment: funding adj $0.49 applied to basis
+BTC Perp (Lot 380abf53),05/29/2025,05/30/2025,1307565.07,1347954.92,B,-40389.85,SHORT,380abf53,FIFO,Aggressive treatment: funding adj $143.65 applied to basis
+BTC Perp (Lot ffa1df9b),05/29/2025,05/30/2025,2409721.43,2487024.69,B,-77303.26,SHORT,ffa1df9b,FIFO,Aggressive treatment: funding adj $264.89 applied to basis
+BTC Perp (Lot b542faad),05/29/2025,05/30/2025,1994346.94,2059373.24,B,-65026.3,SHORT,b542faad,FIFO,Aggressive treatment: funding adj $219.04 applied to basis
+BTC Perp (Lot 0d56f2f0),05/29/2025,05/30/2025,999725.21,1042411.22,B,-42686.01,SHORT,0d56f2f0,FIFO,Aggressive treatment: funding adj $110.86 applied to basis
+BTC Perp (Lot 96426d8b),05/29/2025,05/30/2025,1294882.0,1350073.77,B,-55191.77,SHORT,96426d8b,FIFO,Aggressive treatment: funding adj $143.53 applied to basis
+BTC Perp (Lot c3bff98b),05/29/2025,05/30/2025,999758.1,1042504.58,B,-42746.48,SHORT,c3bff98b,FIFO,Aggressive treatment: funding adj $110.81 applied to basis
+BTC Perp (Lot fb72a14c),05/29/2025,05/30/2025,954418.01,994572.82,B,-40154.81,SHORT,fb72a14c,FIFO,Aggressive treatment: funding adj $105.71 applied to basis
+BTC Perp (Lot 4ea4c2bf),05/29/2025,05/30/2025,1349137.11,1398811.16,B,-49674.05,SHORT,4ea4c2bf,FIFO,Aggressive treatment: funding adj $148.73 applied to basis
+BTC Perp (Lot 8324316a),05/29/2025,05/30/2025,1349131.91,1398013.12,B,-48881.21,SHORT,8324316a,FIFO,Aggressive treatment: funding adj $148.64 applied to basis
+BTC Perp (Lot 203448db),05/29/2025,05/30/2025,1044899.16,1085065.62,B,-40166.46,SHORT,203448db,FIFO,Aggressive treatment: funding adj $115.29 applied to basis
+BTC Perp (Lot 203448db),05/29/2025,05/30/2025,1337368.53,1388777.66,B,-51409.13,SHORT,203448db,FIFO,Aggressive treatment: funding adj $147.57 applied to basis
+BTC Perp (Lot 203448db),05/29/2025,05/30/2025,2317350.78,2406684.23,B,-89333.44,SHORT,203448db,FIFO,Aggressive treatment: funding adj $255.73 applied to basis
+BTC Perp (Lot 3069e2ac),05/29/2025,05/30/2025,1045399.04,1085375.69,B,-39976.65,SHORT,3069e2ac,FIFO,Aggressive treatment: funding adj $115.29 applied to basis
+BTC Perp (Lot 0ce53394),05/29/2025,05/30/2025,1349123.4,1401317.71,B,-52194.31,SHORT,0ce53394,FIFO,Aggressive treatment: funding adj $148.86 applied to basis
+BTC Perp (Lot 02d1bd40),05/29/2025,05/30/2025,2999.19,3069.97,B,-70.78,SHORT,02d1bd40,FIFO,Aggressive treatment: funding adj $0.33 applied to basis
+kPEPE Perp (Lot f47541b3),05/26/2025,05/30/2025,303753.28,362980.54,B,-59227.26,SHORT,f47541b3,FIFO,Aggressive treatment: funding adj $178.55 applied to basis
+HYPE Spot (Lot 6f185148),05/12/2025,06/02/2025,32.74,24.42,B,8.32,SHORT,6f185148,FIFO,§1091 wash sale does not apply to crypto
+BTC Perp (Lot 7c701bb5),06/02/2025,06/05/2025,1831362.8,1872566.87,B,-41204.08,SHORT,7c701bb5,FIFO,"Aggressive treatment: funding adj $1,100.35 applied to basis"
+BTC Perp (Lot 6771c332),06/03/2025,07/15/2025,663417.66,611930.18,B,51487.47,SHORT,6771c332,FIFO,Aggressive treatment: funding adj $411.93 applied to basis
+HYPE Perp (Lot 2759fcde),07/16/2025,07/16/2025,28.54,28.8,B,-0.26,SHORT,2759fcde,FIFO,
+HYPE Perp (Lot 92a219ae),07/17/2025,07/17/2025,253.73,248.96,B,4.77,SHORT,92a219ae,FIFO,
+ETH Perp (Lot 9f8dd38a),05/23/2025,07/17/2025,310348.79,225999.39,B,84349.4,SHORT,9f8dd38a,FIFO,
+ETH Perp (Lot 9f8dd38a),05/23/2025,07/17/2025,302354.65,220215.56,B,82139.09,SHORT,9f8dd38a,FIFO,
+ETH Perp (Lot 9f8dd38a),05/23/2025,07/17/2025,410021.44,298624.58,B,111396.86,SHORT,9f8dd38a,FIFO,
+ETH Perp (Lot 9f8dd38a),05/23/2025,07/17/2025,258916.74,188567.46,B,70349.28,SHORT,9f8dd38a,FIFO,
+ETH Perp (Lot ce062cfb),05/23/2025,07/17/2025,310445.92,225928.72,B,84517.2,SHORT,ce062cfb,FIFO,
+ETH Perp (Lot 7a809b46),07/19/2025,07/19/2025,10319.74,10323.04,B,-3.29,SHORT,7a809b46,FIFO,
+DOGE Perp (Lot 3ad7cb14),07/20/2025,07/21/2025,241.36,249.33,B,-7.97,SHORT,3ad7cb14,FIFO,Aggressive treatment: funding adj $0.23 applied to basis
+kPEPE Perp (Lot dda5dc24),07/21/2025,07/21/2025,348.46,353.21,B,-4.75,SHORT,dda5dc24,FIFO,
+BTC Perp (Lot 47d41c6b),07/21/2025,07/23/2025,20084.51,19986.55,B,97.96,SHORT,47d41c6b,FIFO,Aggressive treatment: funding adj $6.27 applied to basis
+kPEPE Perp (Lot a15081a8),07/27/2025,12/23/2025,60309.62,194089.55,B,-133779.92,SHORT,a15081a8,FIFO,Aggressive treatment: funding adj $59.78 applied to basis
+BTC Perp (Lot a997431c),07/22/2025,12/23/2025,149984.0,206616.5,B,-56632.49,SHORT,a997431c,FIFO,Aggressive treatment: funding adj $57.00 applied to basis
+BTC Perp (Lot ee128686),07/22/2025,12/24/2025,131752.57,181069.0,B,-49316.43,SHORT,ee128686,FIFO,Aggressive treatment: funding adj $51.25 applied to basis

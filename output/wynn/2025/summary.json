@@ -1,0 +1,24 @@
+{
+  "client": "wynn",
+  "tax_year": 2025,
+  "generated_at": "2026-05-16T05:53:21.538718+00:00",
+  "note": "Precomputed from full wynn 2025 dataset. The app reads these when the large source files (postprocess/unified/, postprocess/fees/) are absent (e.g. fresh clone). Re-run Pipeline overwrites with live computation.",
+  "metrics": {
+    "hl_events": 538740,
+    "evm_events": 2887,
+    "bridges": 134,
+    "hl_fees": 3696188.75,
+    "funding_paid": 7988748.59,
+    "evm_gas_fees": 0.0,
+    "net_gl": 10481697.32,
+    "st_gl": 10481697.32,
+    "lt_gl": 0.0,
+    "form_8275_items": 9
+  },
+  "sample_metadata": {
+    "full_unified_rows": 541627,
+    "pruned_unified_rows": 3538,
+    "full_form_8949_rows": 533450,
+    "pruned_form_8949_rows": 150
+  }
+}
